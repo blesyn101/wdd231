@@ -414,6 +414,8 @@ footer img {
     margin: 1rem auto;
 }
 
+/* Join Page */
+
 /* Join section */
 .join {
     text-align: center;
@@ -433,6 +435,27 @@ footer img {
     color: var(--heading-color);
 }
 
-/* Join Page */
+/* Discovery Page */
+
+#discover-grid {
+    display: grid;
+    gap: 1rem;
+    
+    grid-template-areas: 
+    "name"
+    "image"
+    "description"
+    "address"
+    ;
+}
+#discover-grid div h2 {
+    grid-area: name;
+}
+#discover-grid div img {
+    grid-area: image;
+}
+#discover-grid div p {
+    grid-area: description;
+}
 
 

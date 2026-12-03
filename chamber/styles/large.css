@@ -68,5 +68,9 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
+  #discover-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
 
 }
