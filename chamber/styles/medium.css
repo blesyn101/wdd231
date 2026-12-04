@@ -16,3 +16,24 @@
 }
  
 }
+
+@media (min-width: 1024px) {
+
+    #discover-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+    
+    #discover-grid div {
+
+    grid-template-areas: 
+    "name name "
+    "image description"
+    "image address"
+    "button button";
+}
+/* this kinda looks dublicate cos i already have large.css but its nt working, like its not displaying 
+as it ought on large screen so i put it here and it  */
+ 
+}
