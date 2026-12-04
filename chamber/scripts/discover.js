@@ -27,4 +27,28 @@ function displayPlaces(places) {
 displayPlaces(places);
 
 // Local storage for user visit
-const lastVisit = document.querySelector("#visit-message");
+function displayVisitMessage() {
+  // milliseconds to days constant = 1000 ms/s * 60 s/m * 60 m/h * 24 h/day
+  const msToDays = 86400000;
+
+  // retieve previous visit
+  const lastVisit = localStorage.getItem("lastVisit");
+  const message = document.querySelector("#visit-message");
+  const now = Date.now();
+
+  if (!lastVisit) {
+    message.textContent = "Welcome! Let us know if you have any questions.";
+  } else {
+    const days = Math.floor((now - Number(lastVisit)) / msToDays);
+    if (days < 1) {
+      message.textContent = "Back so soon! Awesome!";
+    } else if (days == 1) {
+      message.textContent = "You visited 1 day ago"
+    }
+    else {
+      message.textContent = `You last visited ${days} days ago.`;
+    }
+  }
+  localStorage.setItem("lastVisit", now)
+}
+displayVisitMessage();

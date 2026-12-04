@@ -465,9 +465,11 @@ footer img {
     width: 100%;
 }
 #discover-grid div p {
+    margin: 0.5rem 10px;
     grid-area: description;
 }
 #discover-grid div address {
+    margin: 0.5rem 10px;
     grid-area: address;
 }
 #discover-grid div button {

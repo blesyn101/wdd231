@@ -84,4 +84,9 @@
       "image address"
   }
 
+  /* CSS property effect on hovers */
+#discover-grid div figure img:hover{
+    opacity: 80%;
+}
+
 }
