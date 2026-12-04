@@ -68,9 +68,20 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-  #discover-grid {
-    grid-template-columns: repeat(3, 1fr);
-}
+    /* Discover page */
+    #discover-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 1fr 1fr;
+  }
 
+  #discover-grid div {
+    display: grid;
+      
+      grid-template-areas: 
+      "name"
+      "image description"
+      "image address"
+  }
 
 }

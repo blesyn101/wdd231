@@ -437,7 +437,11 @@ footer img {
 
 /* Discovery Page */
 
-#discover-grid {
+#discover-grid div {
+    margin: 1rem 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+
     display: grid;
     gap: 1rem;
     
@@ -446,16 +450,33 @@ footer img {
     "image"
     "description"
     "address"
-    ;
+    "button";
 }
 #discover-grid div h2 {
+    margin: 1rem 10px;
     grid-area: name;
 }
-#discover-grid div img {
+#discover-grid div figure {
     grid-area: image;
+    margin: 0;
+}
+#discover-grid div figure img {
+    object-fit: cover;
+    width: 100%;
 }
 #discover-grid div p {
     grid-area: description;
 }
-
-
+#discover-grid div address {
+    grid-area: address;
+}
+#discover-grid div button {
+    grid-area: button;
+    background-color: var(--Background-color);
+    color: var(--primary-color);
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 3px solid ;
+}

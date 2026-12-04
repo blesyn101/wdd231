@@ -9,10 +9,10 @@ function displayPlaces(places) {
   discoverContainer.innerHTML = "";
 
   places.forEach((place) => {
-    const card = document.createElement("div");
-    card.classList.add("card");
+    const dcard = document.createElement("div");
+    dcard.classList.add("dcard");
 
-    card.innerHTML = `
+    dcard.innerHTML = `
         <h2 class="card-title">${place.name}</h2>
         <figure><img src="images/${place.image}" alt="${place.name}" width="300" height="200" loading="lazy"></figure>
         <p>${place.description}</p>
@@ -20,8 +20,11 @@ function displayPlaces(places) {
         <button>learn more</button>
         `;
 
-    discoverContainer.appendChild(card);
+    discoverContainer.appendChild(dcard);
   });
 }
 
 displayPlaces(places);
+
+// Local storage for user visit
+const lastVisit = document.querySelector("#visit-message");
