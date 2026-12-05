@@ -13,7 +13,7 @@
     <!-- Open graph Meta Tags -->
     <meta property="og:title" content="Benin City Chamber of Commerce">
     <meta property="og:description" content="Discover and connect with businesses in Benin City, Edo State.">
-    <meta property="og:image" content="https://blesyn101.github.io/wdd231/chamber/images/benin-city.webp">
+    <meta property="og:image" content="https://blesyn101.github.io/wdd231/chamber/images/og-logo">
     <meta property="og:url" content="https://blesyn101.github.io/wdd231/chamber/index.html">
     <meta property="og:type" content="website">
 
@@ -34,10 +34,8 @@
 
 
     <!-- scripts -->
-    <!-- <script src="scripts/directory.js" defer></script> -->
-    <script src="scripts/directory.js" defer></script>
-    <script src="scripts/home.js" defer></script>
-    <script src="join.html" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/join.js" defer></script>
 
 
 </head>
@@ -65,40 +63,49 @@
     <main>
         <h1>Join Benin City Chamber Of Commerce</h1>
         <form method="get" action="thankyou.html">
-            <label for="firstName">First Name</label>
-            <input id="firstName" type="text" required name="firstName" title="fName" autocomplete="given-name">
+            <label>First Name
+                <input id="firstName" type="text" required name="firstName" title="first Name" autocomplete="given-name">
+            </label>
             
-            <label for="LastName">Last Name</label>
-            <input id="lastName" type="text" required name="lastName" title="lName" autocomplete="family-name">
+            <label>Last Name
+                <input id="lastName" type="text" required name="lastName" title="last Name" autocomplete="family-name">
+            </label>
            
-            <label for="title">Organization Title</label>
-            <input id="title" type="text" required name="title" title="title" autocomplete="organization-title"> <!-- i will come bak to this to add attern to only accept alpha characters, hyphens, and spaces with a minimum of seven (7) characters  -->
+            <label>Organization Title
+                <input id="title" type="text" required name="title" title="title" autocomplete="organization-title"> <!-- i will come bak to this to add attern to only accept alpha characters, hyphens, and spaces with a minimum of seven (7) characters  -->
+            </label>
            
-            <label for="email">Email</label>
-            <input id="email" type="email" required name="email" title="email" autocomplete="email" placeholder="example@email.com">
+            <label>Email
+                <input id="email" type="email" required name="email" title="email" autocomplete="email" placeholder="example@email.com">
+            </label>
            
-            <label for="Phone">Phone</label>
-            <input id="phone" type="tel" required name="phone" title="phone" autocomplete="tel">
+            <label>Phone
+                <input id="phone" type="tel" required name="phone" title="phone" autocomplete="tel">
+            </label>
            
-            <label for="business-name">Business/Organization's Name</label>
-            <input id="business-name" type="text" required name="business-name" title="business-name" autocomplete="organization">
+            <label>Business/Organization's Name
+                <input id="business-name" type="text" required name="business-name" title="business-name" autocomplete="organization">
+            </label>
             
-            <label for="membership-level"></label>
-            <select name="membership-level" id="membership-level">
-                <option value="" disabled>Select Membership level</option>
-                <option value="np-membership">NP Membership</option>
-                <option value="bronze-membership">Bronze Membership</option>
-                <option value="silver-membership">Silver Membership</option>
-                <option value="gold-membership">Gold Membership</option>
-            </select>
+            <label>
+                <select name="membership-level" id="membership-level">
+                    <option value="" disabled>Select Membership level</option>
+                    <option value="np">NP Membership</option>
+                    <option value="bronze">Bronze Membership</option>
+                    <option value="silver">Silver Membership</option>
+                    <option value="gold">Gold Membership</option>
+                </select>
+            </label>
             
-            <label for="business-description">Business Description</label>
-            <textarea name="business-description" id="business-description" title="business-description"></textarea>
+            <label>Business Description
+                 <textarea name="business-description" id="business-description" title="business-description"></textarea>
+            </label>
+
+            <label><input type="hidden" name="timestamp" id="timestamp">
+            <!-- This fiels contains the current date and time that the form was loaded by the user. -->
+            </label>
             
-            <label for="timestamp"></label>
-            <input type="hidden" name="timestamp" id="timestamp"> <!-- This fiels contains the current date and time that the form was loaded by the user. -->
-            
-            <button type="submit">Join Benin Chamber</button>
+            <input type="submit" value="Join Benin Chamber">
         </form>
 
         <div class="membership-card">
@@ -131,7 +138,7 @@
         <div>
             <p>WDD231 Class Project</p>
             <p>Agharese Iyonawan Blessing</p>
-            <p>&copy; <span id="currentyear"></span>Benin Chamber Of Commerce</p>
+            <p>&copy; <span id="currentyear"></span> Benin Chamber Of Commerce</p>
             <p id="lastModified">Last Modification: </p>
         </div>
     </footer>
