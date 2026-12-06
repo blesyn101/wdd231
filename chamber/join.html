@@ -62,8 +62,9 @@
 
     <main class="join-main">
         <form method="get" action="thankyou.html">
-            <h1>Join Benin City Chamber Of Commerce</h1>
+            <h1>Join The Chamber Of Commerce</h1>
             <h2>Join Form</h2>
+            
             <label>First Name:
                 <input id="firstName" type="text" required name="firstName" title="first Name" autocomplete="given-name">
             </label>
@@ -88,7 +89,9 @@
                 <input id="business-name" type="text" required name="business-name" title="business-name" autocomplete="organization">
             </label>
             
+            <fieldset>
             <label>
+                <legend>Membership Level</legend>
                 <select name="membership-level" id="membership-level">
                     <option value="" disabled>Select Membership level</option>
                     <option value="np">NP Membership</option>
@@ -97,6 +100,7 @@
                     <option value="gold">Gold Membership</option>
                 </select>
             </label>
+            </fieldset>
             
             <label>Business Description
                  <textarea name="business-description" id="business-description" title="business-description"></textarea>
@@ -106,7 +110,7 @@
             <!-- This fiels contains the current date and time that the form was loaded by the user. -->
             </label>
             
-            <input class="join-btn" type="submit" value="Join Benin Chamber">
+            <input class="join-btn" type="submit" value="Apply for Membership">
         </form>
 
         <section class="membership-card">

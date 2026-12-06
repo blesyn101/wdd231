@@ -73,6 +73,10 @@
     display: flex;
     gap: 50px;
 }
+.join-main h1 {
+    text-align: center;
+    padding: 1rem;
+}
 dialog {
     max-width: 550px;
 }
