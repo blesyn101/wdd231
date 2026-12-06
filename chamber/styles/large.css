@@ -68,6 +68,15 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
+  /* Join Page */
+  .join-main {
+    display: flex;
+    gap: 50px;
+}
+dialog {
+    max-width: 550px;
+}
+
     /* Discover page */
     #discover-grid {
       display: grid;

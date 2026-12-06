@@ -8,7 +8,7 @@
         content="Discover local businesses, services, and business opportunities in Benin City, Edo State, Nigeria.">
     <meta name="author" content="Iyonawan Blessing Agharese">
 
-    <title>Home Page | Benin City Chamber of Commerce</title>
+    <title>Join | Benin City Chamber of Commerce</title>
 
     <!-- Open graph Meta Tags -->
     <meta property="og:title" content="Benin City Chamber of Commerce">
@@ -60,10 +60,11 @@
         </nav>
     </header>
 
-    <main>
-        <h1>Join Benin City Chamber Of Commerce</h1>
+    <main class="join-main">
         <form method="get" action="thankyou.html">
-            <label>First Name
+            <h1>Join Benin City Chamber Of Commerce</h1>
+            <h2>Join Form</h2>
+            <label>First Name:
                 <input id="firstName" type="text" required name="firstName" title="first Name" autocomplete="given-name">
             </label>
             
@@ -105,17 +106,97 @@
             <!-- This fiels contains the current date and time that the form was loaded by the user. -->
             </label>
             
-            <input type="submit" value="Join Benin Chamber">
+            <input class="join-btn" type="submit" value="Join Benin Chamber">
         </form>
 
-        <div class="membership-card">
+        <section class="membership-card">
+            <h2>Membership Level</h2>
             <div class="card">
                 <h2 class="card-head">NP Membership</h2>
-                <a href="#" class="membership-link">View more</a>
+                <a href="#" id="np-modal" class="membership-link">View more</a>
             </div>
-        </div>
+
+            <div class="card">
+                <h2 class="card-head">Bronze Membership</h2>
+                <a href="#" id="bronze-modal" class="membership-link">View more</a>
+            </div>
+
+            <div class="card">
+                <h2 class="card-head">Silver Membership</h2>
+                <a href="#" id="silver-modal" class="membership-link">View more</a>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-head">Gold Membership</h2>
+                <a href="#" id="gold-modal" class="membership-link">View more</a>
+            </div>
+        </section>
     </main>
 
+    <dialog id="np-info" class="dialogBox np-dialog">
+        <div>
+            <h2>Non Profit Membership</h2>
+            <button class="closeModal" aria-label="Close dialog">X</button>
+        </div>
+        <p>Benefits Include:</p>
+        <ul>
+            <li>Free Soda at snack bar</li>
+            <li>Community Participation</li>
+            <li>Access to Networking events</li>
+        </ul>
+        <h3>Cost:Free</h3>
+    </dialog>
+
+    <dialog id="bronze-info" class="dialogBox bronze-dialog">
+        <div>
+            <h2>Bronze Membership</h2>
+            <button class="closeModal" aria-label="Close dialog">X</button>
+        </div>
+        <p>Benefits Include:</p>
+        <ul>
+            <li>Free Soda at snack bar</li>
+            <li>Community Participation</li>
+            <li>Access to Networking events</li>
+            <li>Training Discount</li>
+        </ul>
+        <h3>Cost:$10 annual</h3>
+    </dialog>
+
+    <dialog id="silver-info" class="dialogBox silver-dialog">
+        <div>
+            <h2>Silver Membership</h2>
+            <button class="closeModal" aria-label="Close dialog">X</button>
+        </div>
+        <p>Benefits Include:</p>
+        <ul>
+            <li>Free Soda at snack bar</li>
+            <li>Community Participation</li>
+            <li>Access to Networking events</li>
+            <li>Training Discount</li>
+            <li>Business Promotion</li>
+            <li>Event Discount</li>
+        </ul>
+        <h3>Cost:$20 annual</h3>
+    </dialog>
+
+    <dialog id="gold-info" class="dialogBox gold-dialog">
+        <div>
+            <h2>Gold Membership</h2>
+            <button class="closeModal" aria-label="Close dialog">X</button>
+        </div>
+        <p>Benefits Include:</p>
+    <ul>
+        <li>Home Page Spotlight</li>
+        <li>Access to premium advertising</li> 
+        <li>Free Soda at snack bar</li>
+        <li>Community Participation</li>
+        <li>Access to Networking events</li>
+        <li>Training Discount</li>
+        <li>Business Promotion</li>
+        <li>Event Discount</li>       
+    </ul>
+    <h3>Cost:$30 annual</h3>
+    </dialog>
 
 
     <footer>
