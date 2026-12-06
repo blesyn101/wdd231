@@ -517,6 +517,23 @@ dialog p {
     background: rgb(0 0 0 / 70%);
   }
 
+  /* Thankyou Page */
+  #application-details {
+    margin-bottom: 10px;
+  }
+.return-home {
+    background-color: var(--primary-color);
+    color: var(--heading-color);
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}  
+.return-home:hover {
+    background-color: var(--hover);
+    color: var(--primary-color);
+}
+
 /* Discovery Page */
 
 #discover-grid div {

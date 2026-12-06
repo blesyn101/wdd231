@@ -1,3 +1,4 @@
+// generates and stores the timestamp
 const timestamp = document.querySelector("#timestamp");
 timestamp.value = new Date().toISOString();
 
