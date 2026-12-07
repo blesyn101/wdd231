@@ -7,7 +7,7 @@
     <meta name="description" content="Discover entry-level jobs, internships, and career opportunities with AntoHire.">
     <meta name="author" content="Iyonawan Blessing Agharese">
 
-    <title>AntoHire Home Page | Find Your Next Opportunity </title>
+    <title>AntoHire Find Job Page</title>
 
     <!-- Open graph Meta Tags -->
     <meta property="og:title" content="AntoHire Job Board">
@@ -35,7 +35,7 @@
 
     <!-- scripts -->
     <script src="scripts/navigation.js" defer></script>
-    <script src="scripts/home.js" defer></script>
+    <script src="scripts/jobs.js" defer></script>
 
 
 </head>
@@ -49,44 +49,33 @@
         <button type="button" id="menu" aria-label="navigation menu"></button>
         <nav>
             <ul class="navigation">
-                <li><a href="index.html" title="Home" class="active">Home</a></li>
-                <li><a href="jobs.html" title="Jobs">Find Jobs</a></li>
+                <li><a href="index.html" title="Home">Home</a></li>
+                <li><a href="jobs.html" title="Jobs" class="active">Find Jobs</a></li>
                 <li><a href="about.html" title="About">About</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+        <h1>Find Job</h1>
         <!-- Hero section -->
         <section class="hero">
             <div class="hero-content">
-                <h1 class="hero-tagline">Find Your Next Opportunity</h1>
-                <p>Discover jobs that move your career forward.</p>
-
                 <form action="jobs.html" method="get" class="search-form">
                     <div>
                         <label><input type="search" id="keyword" aria-label="search jobs" name="keyword"
                                 placeholder="Search jobs..."> </label>
-                        <input type="submit" class="search-btn" value="Search Jobs">
+                        <label><input type="text" id="job-category" aria-label="job-category" name="job-category" placeholder="Category..."> </label>
+                        <!-- submit search button -->
+                        <input type="submit" class="search-btn" value="Search">
                     </div>
                 </form>
             </div>
         </section>
 
-        <!-- Job Categories -->
-        <section class="card job-categories">
-            <h2>Job Categories</h2>
+    
 
-            <!-- Filter Buttons: Tech Design Customer Support Marketing -->
-            <div id="display-job" class="job-filters">
-                <button class="filter-btn active" data-filter="technology">Technology</button>
-                <button class="filter-btn" data-filter="design">Design</button>
-                <button class="filter-btn" data-filter="customer">Customer Support</button>
-                <button class="filter-btn" data-filter="marketing">Marketing</button>
-            </div>
-        </section>
-
-        <!-- Nested container for feature job cards. I will change this in js later -->
+        <!-- Js will display all jobs Nested container for feature job cards. -->
         <section>
             <div id="job-container" class="job-grid">
                 <div class="job-item" data-category="technology">
@@ -94,6 +83,10 @@
                     <div>
                         <p>company</p>
                         <p>location</p>
+                    </div>
+                    <div>
+                        <a href="">View details</a>
+                        <a href="">Save job</a>
                     </div>
                 </div>
 
@@ -103,6 +96,10 @@
                         <p>company</p>
                         <p>location</p>
                     </div>
+                    <div>
+                        <a href="">View details</a>
+                        <a href="">Save job</a>
+                    </div>
                 </div>
 
                 <div class="job-item" data-category="customer">
@@ -110,6 +107,10 @@
                     <div>
                         <p>company</p>
                         <p>location</p>
+                    </div>
+                    <div>
+                        <a href="">View details</a>
+                        <a href="">Save job</a>
                     </div>
                 </div>
 
@@ -119,17 +120,16 @@
                         <p>company</p>
                         <p>location</p>
                     </div>
+                    <div>
+                        <a href="">View details</a>
+                        <a href="">Save job</a>
+                    </div>
                 </div>
             </div>
 
         </section>
 
-        <section class="explore-jobs">
-            <h2>Explore more jobs</h2>
-            <p>Get access to more job opportunities</p>
-            <a href="jobs.html" class="explore">Explore</a>
-        </section>
-
+        
     </main>
 
 

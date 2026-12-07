@@ -164,7 +164,7 @@ header {
 .search-form label {
   width: 100%;
 }
-.search-form input[type="search"]{
+#keyword, #job-category{
     height: 50px;
     width: 100%;
     border-radius: 8px;
@@ -229,7 +229,7 @@ div.job-item {
 .explore-jobs p {
   margin: 0.8rem 0;
 }
-.explore-jobs a  {
+.explore-btn  {
   padding: 10px;
   color: var(--white);
   background-color: var(--secondary-color);
@@ -262,4 +262,32 @@ footer img {
 }
 footer a {
   text-decoration: none;
+}
+
+/* about page */
+.contact-form label {
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+}
+
+.contact-form input, .contact-form textarea {
+    height: 50px;
+    width: 100%;
+    border-radius: 5px;
+    border-color: var(--Background-color);
+}
+.contact-form .radio-input {
+  height: 20px;
+  width: 50%;
+}
+
+.contact-form btn {
+    background-color: var(--Background-color);
+    color: var(--primary-color);
+}
+
+.join-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--heading-color);
 }
