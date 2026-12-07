@@ -44,6 +44,13 @@
   color: var(--white);
   border-radius: 8px;
 }
+/* Job Container section */
+/* Job grid layout */
+.job-grid {
+  display: grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap: 10px;
+}
 
 
 

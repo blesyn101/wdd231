@@ -22,7 +22,7 @@ h1 {
 
 
 section {
-    background-color: var(--bg-color);
+    background-color: #eceeef;
     padding: 1rem 2rem;
     margin-bottom: 2rem;
     border-radius: 8px;
@@ -129,7 +129,7 @@ header {
   padding: 1rem;
   text-align: left;
   text-decoration: none;
-  color: var(--white-color);
+  color: var(--white);
   font-weight: 700;
 }
 
@@ -198,10 +198,50 @@ header {
   border: 1px solid var(--primary-color);
   color: var(--primary-color);
 }
-.filter-btn:hover {
+.filter-btn:hover, .filter-btn.active {
   background-color: var(--secondary-color);
-  color: var(--primary-color);
+  color: var(--white);
 }
+/* job container section */
+div.job-item {
+  border-radius: 5px;
+  padding: 5px;
+}
+
+/* Job Grid Layout */
+    .job-grid {
+      gap: 1px;
+      border-radius: 5px;
+    }
+
+  /* Individual Certificate Cards */
+.job-item {
+    margin: 5px;
+    text-align: center;
+    background-color: var(--bg-color);
+}
+.job-item div p {
+  margin: 0.5rem 0;
+  display: inline;
+}
+
+/* Explore job section */
+.explore-jobs p {
+  margin: 0.8rem 0;
+}
+.explore-jobs a  {
+  padding: 10px;
+  color: var(--white);
+  background-color: var(--secondary-color);
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.explore-jobs a:hover {
+  background-color: var(--primary-color);
+}
+
+
 
 
   /* Footer */
@@ -213,7 +253,7 @@ header {
     text-align: center;
 }
 footer h3, footer a {
-    color: var(--white-color);
+    color: var(--white)
 }
 
 footer img {
