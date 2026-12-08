@@ -8,7 +8,6 @@ const myinfo = document.querySelector("#mydialog p");
 
 myclose.addEventListener("click", () => mydialog.close());
 
-
 const jobContainer = document.querySelector("#job-container");
 
 async function getJobDetails() {
@@ -23,6 +22,15 @@ async function getJobDetails() {
   } catch (error) {
     console.error(error);
   }
+}
+
+// Local storage. Retrieve savedJobs
+let savedJobs = localStorage.getItem("savedJobs");
+// Check if jobs were previously saved
+if (savedJobs) {
+  savedJobs = JSON.parse(savedJobs); //Convert string job retrieved from Local Storage back into a js array.
+} else {
+    savedJobs = [];
 }
 
 const displayJobs = (jobs) => {
@@ -49,7 +57,6 @@ const displayJobs = (jobs) => {
     viewDetails.textContent = "View details";
 
     saveJob.textContent = "Save job";
-    saveJob.setAttribute("href", "#");
 
     jobItem.setAttribute("data-category", job.category);
 
@@ -69,26 +76,44 @@ const displayJobs = (jobs) => {
     jobItem.appendChild(infoDiv2);
 
     //   add item to main container
-      jobContainer.appendChild(jobItem);
-      
-      viewDetails.addEventListener("click", () => {
-        mytitle.textContent = job.jobTitle;
+    jobContainer.appendChild(jobItem);
 
-        myinfo.innerHTML = `
+    //  view details in the modal
+    viewDetails.addEventListener("click", () => {
+      mytitle.textContent = job.jobTitle;
+
+      myinfo.innerHTML = `
         <p><strong>company: </strong> ${job.companyName}</p>
         <p><strong>Location:</strong> ${job.location}</p>
         <p><strong>Category:</strong> ${job.category}</p>
         <p><strong>Description:</strong> ${job.description}</p>
         `;
-          mydialog.showModal();
-      });
+      mydialog.showModal();
+    });
+      
+      // event listerner to add job
+      saveJob.addEventListener("click", () => {
+          // Check if the job has already been saved
+          let jobExists = false;
 
+          //  Check every job inside savedjob and check if it exist
+          savedJobs.forEach((savedJob) => {
+              if (savedJob.jobTitle === job.jobTitle) {
+                  jobExists = true;
+              }
+          });
+
+          if (jobExists) {
+            saveJob.textContent = "Already saved"
+          } else {
+              savedJobs.push(job);
+
+              localStorage.setItem("savedJobs", JSON.stringify(savedJobs));
+          }
+          
+      })
+      
   });
-
-    
 };
 
 getJobDetails();
-
-
-
