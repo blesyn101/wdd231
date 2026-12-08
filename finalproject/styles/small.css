@@ -226,10 +226,15 @@ div.job-item {
   display: inline;
   border-right: 2px solid var(--primary-color);
 }
-.job-item div a {
+.job-item div button {
   margin-right: 0.5rem;
   text-decoration: none;
-  color: var(--secondary-color);
+  color: var(--white);
+  background-color: var(--secondary-color);
+  padding: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
 }
 
 /* Explore job section */
@@ -244,7 +249,7 @@ div.job-item {
   text-decoration: none;
   cursor: pointer;
 }
-.explore-jobs a:hover {
+.explore-jobs a:hover, .job-item div button:hover {
   background-color: var(--primary-color);
 }
 
@@ -270,6 +275,40 @@ footer img {
 footer a {
   text-decoration: none;
 }
+
+/* Find job page */
+dialog {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    border: 5px solid var(--secondary-color);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 0 3rem var(--primary-color);
+}
+dialog div {
+    display: flex;
+    gap: 2rem;
+    margin: 1rem 0;
+}
+dialog p {
+    margin: 5px;
+}
+dialog div button {
+  padding: 5px;
+  color: var(--white);
+  background-color: var(--secondary-color);
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+dialog div button:hover {
+  background-color: var(--primary-color);
+}
+/* Style for the backdrop when the dialog is modal */
+::backdrop {
+    background: rgb(0 0 0 / 70%);
+  }
 
 
 /* about page */
