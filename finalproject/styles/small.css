@@ -222,7 +222,14 @@ div.job-item {
 }
 .job-item div p {
   margin: 0.5rem 0;
+  margin-right: 0.5rem;
   display: inline;
+  border-right: 2px solid var(--primary-color);
+}
+.job-item div a {
+  margin-right: 0.5rem;
+  text-decoration: none;
+  color: var(--secondary-color);
 }
 
 /* Explore job section */
@@ -264,6 +271,7 @@ footer a {
   text-decoration: none;
 }
 
+
 /* about page */
 .contact-form label {
     display: flex;
@@ -282,12 +290,12 @@ footer a {
   width: 50%;
 }
 
-.contact-form btn {
-    background-color: var(--Background-color);
-    color: var(--primary-color);
+.contact-form .contact-btn {
+    background-color: var(--secondary-color);
+    color: var(--white);
 }
 
-.join-btn:hover {
+.contact-btn:hover {
     background-color: var(--primary-color);
-    color: var(--heading-color);
+    color: var(--white);
 }

@@ -4,6 +4,7 @@
     "companyName": "TechNova Solutions",
     "location": "Lagos, Nigeria",
     "employmentType": "Internship",
+    "category": "technology",
     "description": "We are looking for a motivated frontend developer intern to assist in building responsive and user-friendly websites using HTML, CSS, and JavaScript. Applicants should have basic knowledge of web development.",
     "applicationLink": "https://antohire.com/apply/frontend-intern"
   },
@@ -12,6 +13,7 @@
     "companyName": "Digital Bridge Africa",
     "location": "Remote",
     "employmentType": "Full-time",
+    "category": "technology",
     "description": "Join our development team to create and maintain modern websites. Candidates should have experience with HTML, CSS, JavaScript, and an interest in learning new technologies.",
     "applicationLink": "https://antohire.com/apply/junior-web-developer"
   },
@@ -20,6 +22,7 @@
     "companyName": "Creative Pixel Studio",
     "location": "Abuja, Nigeria",
     "employmentType": "Internship",
+    "category": "design",
     "description": "Assist the design team in creating user-friendly digital experiences. Basic knowledge of Figma, wireframing, and design principles is an advantage.",
     "applicationLink": "https://antohire.com/apply/uiux-intern"
   },
@@ -28,6 +31,7 @@
     "companyName": "Insight Analytics",
     "location": "Lagos, Nigeria",
     "employmentType": "Full-time",
+    "category": "technology",
     "description": "Support the analytics team by collecting, cleaning, and interpreting data. Applicants should have basic knowledge of Microsoft Excel and data analysis.",
     "applicationLink": "https://antohire.com/apply/data-analyst"
   },
@@ -36,6 +40,7 @@
     "companyName": "Nosa Leader Works",
     "location": "Remote",
     "employmentType": "Part-time",
+    "category": "marketing",
     "description": "Help manage social media accounts, prepare content calendars, create engaging posts, and monitor audience engagement across social platforms.",
     "applicationLink": "https://antohire.com/apply/social-media-assistant"
   },
@@ -44,14 +49,16 @@
     "companyName": "CodeCraft Technologies",
     "location": "Remote",
     "employmentType": "Internship",
+    "category": "technology",
     "description": "Work alongside experienced developers on software development projects. Applicants should understand programming fundamentals and demonstrate a willingness to learn.",
     "applicationLink": "https://antohire.com/apply/software-intern"
   },
   {
-    "jobTitle": "Customer Support Representative",
+    "jobTitle": "Customer Support",
     "companyName": "CloudConnect Services",
     "location": "Ibadan, Nigeria",
     "employmentType": "Full-time",
+    "category": "customer",
     "description": "Respond to customer inquiries through email and chat, resolve basic issues, and maintain positive customer relationships. Good communication and problem-solving skills are required.",
     "applicationLink": "https://antohire.com/apply/customer-support"
   },
@@ -60,6 +67,7 @@
     "companyName": "VisualEdge Creative",
     "location": "Benin City, Nigeria",
     "employmentType": "Internship",
+    "category": "design",
     "description": "Assist with designing promotional materials, social media graphics, and digital content. Applicants should have an interest in graphic design and basic knowledge of design tools.",
     "applicationLink": "https://antohire.com/apply/graphic-design"
   },
@@ -68,6 +76,7 @@
     "companyName": "InnovateTech Hub",
     "location": "Remote",
     "employmentType": "Full-time",
+    "category": "technology",
     "description": "Assist in developing and maintaining Python applications. Knowledge of Python fundamentals, problem-solving, and basic database concepts is preferred.",
     "applicationLink": "https://antohire.com/apply/python-developer"
   },
@@ -76,6 +85,7 @@
     "companyName": "GrowthPoint Africa",
     "location": "Lagos, Nigeria",
     "employmentType": "Part-time",
+    "category": "marketing",
     "description": "Support marketing campaigns, conduct market research, prepare reports, and assist with promotional activities. This role is suitable for graduates and entry-level applicants.",
     "applicationLink": "https://antohire.com/apply/marketing-assistant"
   },
@@ -84,6 +94,7 @@
     "companyName": "NextGen Software",
     "location": "Remote",
     "employmentType": "Internship",
+    "category": "technology",
     "description": "Assist in developing server-side applications and APIs. Basic knowledge of JavaScript, Node.js, and databases is an advantage.",
     "applicationLink": "https://antohire.com/apply/backend-intern"
   },
@@ -92,6 +103,7 @@
     "companyName": "Prime Office Solutions",
     "location": "Abuja, Nigeria",
     "employmentType": "Full-time",
+    "category": "customer",
     "description": "Provide administrative support, organize documents, manage schedules, and assist with daily office operations. Good organizational and communication skills are required.",
     "applicationLink": "https://antohire.com/apply/administrative-assistant"
   },
@@ -100,6 +112,7 @@
     "companyName": "EnotStyles Digital",
     "location": "Remote",
     "employmentType": "Part-time",
+    "category": "marketing",
     "description": "Research and write informative articles, blog posts, and website content. Applicants should have strong writing skills, attention to detail, and an interest in digital content.",
     "applicationLink": "https://enotstyles.com/apply/content-writing"
   },
@@ -108,6 +121,7 @@
     "companyName": "TechAssist Nigeria",
     "location": "Remote",
     "employmentType": "Full-time",
+    "category": "technology",
     "description": "Assist employees with basic technical issues, troubleshoot computer problems, install software, and provide general IT support.",
     "applicationLink": "https://antohire.com/apply/it-support"
   },
@@ -116,6 +130,7 @@
     "companyName": "Bensonic Studio",
     "location": "Remote",
     "employmentType": "Internship",
+    "category": "technology",
     "description": "Work with the development team to build and test mobile applications. Applicants should understand programming fundamentals and have an interest in mobile application development.",
     "applicationLink": "https://antohire.com/apply/mobile-developer"
   }
