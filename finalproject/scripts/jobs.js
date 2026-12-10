@@ -1,4 +1,9 @@
-// Dialog
+// filter search
+const params = new URLSearchParams(window.location.search);
+
+// retrieve value user enter from job.html
+const keyword = params.get("keyword");
+const category = params.get("job-category"); //i will come back to this
 
 // Get a reference to the dialog element
 const mydialog = document.querySelector("#mydialog");
@@ -17,7 +22,7 @@ async function getJobDetails() {
       throw new Error(`Request failed with status ${response.status}`);
     }
     const data = await response.json();
-    console.table(data);
+    // console.table(data);
     displayJobs(data);
   } catch (error) {
     console.error(error);
