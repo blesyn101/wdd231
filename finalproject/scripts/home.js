@@ -15,9 +15,9 @@ async function getJobDetails() {
           const randomIndex = Math.floor(Math.random() * data.length);
 
           //   push selected jobs to display
-          selectedJobs.push(selectedJobs[randomIndex])
+          selectedJobs.push(data[randomIndex])
       }
-    displayJobs(data);
+    displayJobs(selectedJobs);
   } catch (error) {
     console.error(error);
   }
