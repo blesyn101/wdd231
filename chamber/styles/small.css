@@ -440,14 +440,15 @@ footer img {
 }
 
 .join-btn {
-    background-color: var(--Background-color);
-    color: var(--primary-color);
-}
-
-.join-btn:hover {
     background-color: var(--primary-color);
     color: var(--heading-color);
 }
+
+.join-btn:hover {
+    background-color: var(--hover);
+    color: var(--primary-color);
+}
+
 
 /* membership-card Section */
 .membership-card {
