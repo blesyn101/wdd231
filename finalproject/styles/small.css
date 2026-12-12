@@ -179,7 +179,7 @@ header {
   border-radius: 8px;
 }
 
-.search-btn:hover {
+.search-btn:hover, .clear-search:hover {
     background-color: var(--primary-color);
     color: var(--white)
 }
@@ -260,6 +260,8 @@ div.job-item {
   color: var(--white);
   border-radius: 8px;
   margin-left: 2px;
+  display: flex;
+  align-items: center;
 }
 
 
