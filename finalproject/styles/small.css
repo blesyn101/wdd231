@@ -252,6 +252,15 @@ div.job-item {
 .explore-jobs a:hover, .job-item div button:hover {
   background-color: var(--primary-color);
 }
+.clear-search {
+  display: inline-block;
+  text-decoration: none;
+  padding: 5px 5px;
+  background-color: var(--secondary-color);
+  color: var(--white);
+  border-radius: 8px;
+  margin-left: 2px;
+}
 
 
 

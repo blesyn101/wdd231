@@ -24,7 +24,7 @@ async function getJobDetails() {
     const data = await response.json();
     // console.table(data);
 
-    // check is user enter search term to search , call searchJobs or else call displayJobs to display all jobs
+    // check if user enter a keyword, call searchJobs or else call displayJobs to display all jobs
     if (keyword) {
       searchJobs(data);
     } else {
@@ -38,11 +38,17 @@ async function getJobDetails() {
 // function to handle searchjobs
 function searchJobs(data) {
   const filteredJobs = data.filter((job) => {
-    const keywordFilter = job.jobTitle.toLowerCase().includes(keyword.toLowerCase());
+    const searchContent = `${job.jobTitle} ${job.companyName} ${job.category}`;
+    const keywordFilter = searchContent.toLowerCase().includes(keyword.toLowerCase());
     return keywordFilter;
   })
   // display the filteresearch
-  displayJobs(filteredJobs);
+  if (filteredJobs.length === 0) {
+    jobContainer.textContent = "Job Not found"
+  } else {
+    displayJobs(filteredJobs);
+  }
+  
 }
 
 // Local storage. Retrieve savedJobs
@@ -55,6 +61,7 @@ if (savedJobs) {
 }
 
 const displayJobs = (jobs) => {
+    jobContainer.innerHTML = "";
   jobs.forEach((job) => {
     // Create elements to add to jobContainer
 
