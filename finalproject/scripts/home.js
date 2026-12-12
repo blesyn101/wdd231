@@ -17,7 +17,7 @@ async function getJobDetails() {
           //   push selected jobs to display
           selectedJobs.push(data[randomIndex])
       }
-    displayJobs(selectedJobs);
+    displayJobs(selectedJobs); // display the 4 selected job
   } catch (error) {
     console.error(error);
   }

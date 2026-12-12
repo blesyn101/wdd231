@@ -23,10 +23,26 @@ async function getJobDetails() {
     }
     const data = await response.json();
     // console.table(data);
-    displayJobs(data);
+
+    // check is user enter search term to search , call searchJobs or else call displayJobs to display all jobs
+    if (keyword) {
+      searchJobs(data);
+    } else {
+      displayJobs(data);
+    }
   } catch (error) {
     console.error(error);
   }
+}
+
+// function to handle searchjobs
+function searchJobs(data) {
+  const filteredJobs = data.filter((job) => {
+    const keywordFilter = job.jobTitle.toLowerCase().includes(keyword.toLowerCase());
+    return keywordFilter;
+  })
+  // display the filteresearch
+  displayJobs(filteredJobs);
 }
 
 // Local storage. Retrieve savedJobs
