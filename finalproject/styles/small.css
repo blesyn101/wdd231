@@ -187,13 +187,12 @@ header {
 /* Job category section */
 .job-filters {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 5px;
   justify-content: space-between;
 }
 .filter-btn  {
   flex: 1;
-  max-width: 0;
   padding: 0.9rem 1rem;
   font-weight: bold;
   font-size: 1rem;
